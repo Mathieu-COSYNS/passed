@@ -186,13 +186,13 @@ importers:
   .:
     dependencies:
       '@redis/client':
-        specifier: ^6.3.1
+        specifier: ^6.4.0
         version: 6.4.0
       '@t3-oss/env-core':
         specifier: ^0.13.11
         version: 0.13.11(typescript@7.0.2)(zod@4.6.7)
       '@upstash/redis':
-        specifier: ^1.41.0
+        specifier: ^1.41.1
         version: 1.41.1
       nitro:
         specifier: 3.0.261103-rc

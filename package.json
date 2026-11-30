@@ -15,9 +15,9 @@
     "test:e2e": "playwright test"
   },
   "dependencies": {
-    "@redis/client": "^6.3.1",
+    "@redis/client": "^6.4.0",
     "@t3-oss/env-core": "^0.13.11",
-    "@upstash/redis": "^1.41.0",
+    "@upstash/redis": "^1.41.1",
     "nitro": "3.0.261103-rc",
     "zod": "^4.6.7"
   },
