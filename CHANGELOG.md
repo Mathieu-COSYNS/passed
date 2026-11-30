@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.3.3](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.2...v1.3.3) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update npm production non-major ([de0c2f2](https://github.com/Mathieu-COSYNS/passed/commit/de0c2f23b7497e580f6c840bcae6037771072973))
+* **deps:** update npm production non-major ([e49e5e7](https://github.com/Mathieu-COSYNS/passed/commit/e49e5e761294fc8c5a0174895c54635740c94886))
+* **deps:** update npm production non-major ([5b6bff0](https://github.com/Mathieu-COSYNS/passed/commit/5b6bff05997af96d5a8980aba8c53d6713283d46))
+* **deps:** update redis:8-alpine docker digest to 5af8010 ([ce4a4d9](https://github.com/Mathieu-COSYNS/passed/commit/ce4a4d9692df5aea77dcdde881327f6f297839e8))
+* **deps:** update redis:8-alpine docker digest to 5af8010 ([e200056](https://github.com/Mathieu-COSYNS/passed/commit/e200056055669ddb230c8276fbf53ef5fa53bdc9))
+
 ## [1.3.2](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.1...v1.3.2) (2026-11-21)
 
 
