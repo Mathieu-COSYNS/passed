@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.4](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.3...v1.3.4) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update node.js to 454d0b0 ([ad2180c](https://github.com/Mathieu-COSYNS/passed/commit/ad2180c680df2c944e28f1208a0b699eaf0c6adf))
+* **deps:** update redis:8-alpine docker digest to 87c6160 ([22c32e9](https://github.com/Mathieu-COSYNS/passed/commit/22c32e9f43060dd462c7657c39087f3b2fa4fb0d))
+
 ## [1.3.3](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.2...v1.3.3) (2026-11-30)
 
 
