@@ -41,6 +41,7 @@
       "description": "Keep Playwright packages on the same version.",
       "matchPackageNames": ["playwright", "@playwright/test"],
       "groupName": "playwright",
+      "rangeStrategy": "bump",
       "semanticCommitType": "chore",
       "semanticCommitScope": "deps"
     },
