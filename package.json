@@ -27,7 +27,7 @@
     "nitro-test-utils": "^4.0.2",
     "playwright": "^1.66.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
   "engines": {
