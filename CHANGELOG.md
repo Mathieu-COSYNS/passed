@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.3.5](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.4...v1.3.5) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update nitro to 3.0.261211-rc ([8e4895b](https://github.com/Mathieu-COSYNS/passed/commit/8e4895b8415b62e0ae2aea410ffae47b0262a917))
+* **deps:** update nitro to 3.0.261221-rc ([abca408](https://github.com/Mathieu-COSYNS/passed/commit/abca4084bf6cddd4e7643eb7e2a530f647c567f8))
+* **deps:** update node.js to 5f34ae8 ([e81df1a](https://github.com/Mathieu-COSYNS/passed/commit/e81df1ae6cf3e59875a7147a8f714be5d4c2d8be))
+* **deps:** update node.js to 86e5f87 ([53e4a60](https://github.com/Mathieu-COSYNS/passed/commit/53e4a605a5d45e6b569df5384aa0127f1619206a))
+* **deps:** update node.js to df75aad ([a9faec0](https://github.com/Mathieu-COSYNS/passed/commit/a9faec0dacad94d816713a237af2ff9c07871a6f))
+* **deps:** update redis:8-alpine docker digest to 7c001f9 ([89b4a02](https://github.com/Mathieu-COSYNS/passed/commit/89b4a021e8784c7e81442465eb81026b5e5e2555))
+
 ## [1.3.4](https://github.com/Mathieu-COSYNS/passed/compare/v1.3.3...v1.3.4) (2026-12-05)
 
 
